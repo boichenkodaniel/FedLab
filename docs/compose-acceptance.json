@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-18T14:57:42.780461+00:00",
+  "frontend_http": 200,
+  "three_workers": {
+    "id": "e14f67ee-41c8-41ae-be50-3d20213d5af4",
+    "status": "COMPLETED",
+    "rounds": 2,
+    "exports_validated": true
+  },
+  "two_workers": {
+    "id": "7f02343a-a4c8-46e8-b7bd-e46fa4759683",
+    "status": "COMPLETED"
+  },
+  "one_worker": {
+    "id": "c022f9c1-03d7-40f1-be3b-36c88ba6886c",
+    "status": "FAILED",
+    "error_code": "QUORUM_NOT_REACHED"
+  },
+  "restart": {
+    "id": "58518928-4544-44c2-a1a1-220f4860cd40",
+    "status": "FAILED",
+    "round_error": "BACKEND_RESTARTED",
+    "history_preserved": true
+  },
+  "max_detail_and_health_poll_seconds": 0.14964619999955175
+}

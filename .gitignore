@@ -1,0 +1,33 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+frontend/dist/
+artifacts/
+.DS_Store
+*.tsbuildinfo
+
+# Local secrets (keep the configuration example)
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated data and temporary working files
+/tmp/
+/output/
+/.tmp*/
+/worker-data/
+*.log
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Editor and operating system files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+~$*
