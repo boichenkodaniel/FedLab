@@ -31,3 +31,8 @@ htmlcov/
 Thumbs.db
 Desktop.ini
 ~$*
+
+# Keep supporting documentation locally; publish only the root README
+/docs/
+*.md
+!/README.md
